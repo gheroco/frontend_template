@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1300" viewBox="0 0 1000 1300" role="img" aria-labelledby="title desc">
+<title id="title">Keep judgment in the loop</title>
+<desc id="desc">Concept map with human judgment at the centre and four connected responsibilities: frame the task before work, protect attention during work, challenge evidence after work, and keep ownership throughout.</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8" fill="none" stroke="#147D71" stroke-width="1.5" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1000" height="1300" fill="#F9F7F2"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="60" y="82" fill="#17323D" font-size="47" font-weight="700" text-anchor="start">Keep judgment in the loop</text>
+<text x="60" y="137" fill="#536871" font-size="30" font-weight="400" text-anchor="start">Agents can support each part. Your standards and</text>
+<text x="60" y="179" fill="#536871" font-size="30" font-weight="400" text-anchor="start">responsibility connect them.</text>
+<path d="M270 496 V526 H365 V554" fill="none" stroke="#B7C8C5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M730 496 V526 H635 V554" fill="none" stroke="#B7C8C5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M365 724 V752 H270 V786" fill="none" stroke="#B7C8C5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M635 724 V752 H730 V786" fill="none" stroke="#B7C8C5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="224" width="420" height="272" rx="26" fill="#E1F0EB" stroke="none" stroke-width="2"/>
+<text x="87" y="267" fill="#147D71" font-size="23" font-weight="700" text-anchor="start" letter-spacing="1.8">BEFORE</text>
+<text x="87" y="324" fill="#17323D" font-size="31" font-weight="700" text-anchor="start">Frame the task</text>
+<text x="87" y="375" fill="#17323D" font-size="27" font-weight="400" text-anchor="start">Name the problem.</text>
+<text x="87" y="414" fill="#17323D" font-size="27" font-weight="400" text-anchor="start">Write a hypothesis.</text>
+<text x="87" y="453" fill="#17323D" font-size="27" font-weight="400" text-anchor="start">Define “done”.</text>
+<rect x="520" y="224" width="420" height="272" rx="26" fill="#E2EAF3" stroke="none" stroke-width="2"/>
+<text x="547" y="267" fill="#426B8A" font-size="23" font-weight="700" text-anchor="start" letter-spacing="1.8">DURING</text>
+<text x="547" y="324" fill="#17323D" font-size="31" font-weight="700" text-anchor="start">Protect attention</text>
+<text x="547" y="375" fill="#17323D" font-size="27" font-weight="400" text-anchor="start">Review assumptions.</text>
+<text x="547" y="414" fill="#17323D" font-size="27" font-weight="400" text-anchor="start">Notice small decisions.</text>
+<text x="547" y="453" fill="#17323D" font-size="27" font-weight="400" text-anchor="start">Control the workload.</text>
+<rect x="60" y="786" width="420" height="272" rx="26" fill="#F8ECCE" stroke="none" stroke-width="2"/>
+<text x="87" y="829" fill="#986621" font-size="23" font-weight="700" text-anchor="start" letter-spacing="1.8">AFTER</text>
+<text x="87" y="886" fill="#17323D" font-size="31" font-weight="700" text-anchor="start">Question evidence</text>
+<text x="87" y="937" fill="#17323D" font-size="27" font-weight="400" text-anchor="start">Read what ran.</text>
+<text x="87" y="976" fill="#17323D" font-size="27" font-weight="400" text-anchor="start">Inspect what it proved.</text>
+<text x="87" y="1015" fill="#17323D" font-size="27" font-weight="400" text-anchor="start">Ask what it missed.</text>
+<rect x="520" y="786" width="420" height="272" rx="26" fill="#F5E1DA" stroke="none" stroke-width="2"/>
+<text x="547" y="829" fill="#A55143" font-size="23" font-weight="700" text-anchor="start" letter-spacing="1.8">THROUGHOUT</text>
+<text x="547" y="886" fill="#17323D" font-size="31" font-weight="700" text-anchor="start">Keep ownership</text>
+<text x="547" y="937" fill="#17323D" font-size="27" font-weight="400" text-anchor="start">Know your limits.</text>
+<text x="547" y="976" fill="#17323D" font-size="27" font-weight="400" text-anchor="start">Practise valued skills.</text>
+<text x="547" y="1015" fill="#17323D" font-size="27" font-weight="400" text-anchor="start">Own the consequences.</text>
+<rect x="190" y="554" width="620" height="170" rx="34" fill="#17323D" stroke="none" stroke-width="2"/>
+<text x="500" y="612" fill="#FFFFFF" font-size="37" font-weight="700" text-anchor="middle">HUMAN JUDGMENT</text>
+<text x="500" y="663" fill="#D8EBE4" font-size="29" font-weight="400" text-anchor="middle">Understand · question · decide</text>
+<text x="500" y="700" fill="#D8EBE4" font-size="26" font-weight="400" text-anchor="middle">Responsibility stays with you.</text>
+<text x="76" y="1130" fill="#536871" font-size="30" font-weight="700" text-anchor="start">The goal is deliberate delegation: use the agent’s</text>
+<text x="76" y="1172" fill="#536871" font-size="30" font-weight="700" text-anchor="start">help while staying able to explain and defend the</text>
+<text x="76" y="1214" fill="#536871" font-size="30" font-weight="700" text-anchor="start">result.</text>
+<path d="M60 1233 H940" fill="none" stroke="#B7C8C5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="1269" fill="#536871" font-size="19" font-weight="700" text-anchor="start" letter-spacing="2">STORY ATLAS</text>
+<text x="940" y="1269" fill="#536871" font-size="19" font-weight="400" text-anchor="end">Concept map · based on the article</text>
+</g></svg>

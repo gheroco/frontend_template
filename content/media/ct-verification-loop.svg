@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1300" viewBox="0 0 1000 1300" role="img" aria-labelledby="title desc">
+<title id="title">Build an evidence loop</title>
+<desc id="desc">Set a brief, hypothesis and definition of done before agent work. Collect evidence, inspect what checks proved and missed, and either revise or ship with responsibility. Passing a check is not a guarantee.</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8" fill="none" stroke="#147D71" stroke-width="1.5" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1000" height="1300" fill="#F9F7F2"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="60" y="82" fill="#17323D" font-size="50" font-weight="700" text-anchor="start">Build an evidence loop</text>
+<text x="60" y="137" fill="#536871" font-size="30" font-weight="400" text-anchor="start">Define “verified” before work starts. Review evidence</text>
+<text x="60" y="179" fill="#536871" font-size="30" font-weight="400" text-anchor="start">before the summary.</text>
+<rect x="170" y="218" width="740" height="154" rx="26" fill="#E1F0EB" stroke="none" stroke-width="2"/>
+<text x="204" y="262" fill="#147D71" font-size="24" font-weight="700" text-anchor="start" letter-spacing="1.2">01  FRAME THE TASK</text>
+<text x="204" y="311" fill="#17323D" font-size="32" font-weight="700" text-anchor="start">Brief + hypothesis + definition of</text>
+<text x="204" y="353" fill="#17323D" font-size="32" font-weight="700" text-anchor="start">done</text>
+<rect x="170" y="410" width="740" height="144" rx="26" fill="#E2EAF3" stroke="none" stroke-width="2"/>
+<text x="204" y="454" fill="#426B8A" font-size="24" font-weight="700" text-anchor="start" letter-spacing="1.2">02  LET THE AGENT WORK</text>
+<text x="204" y="503" fill="#17323D" font-size="32" font-weight="700" text-anchor="start">Implement, investigate, or draft.</text>
+<rect x="170" y="592" width="740" height="154" rx="26" fill="#E1F0EB" stroke="none" stroke-width="2"/>
+<text x="204" y="636" fill="#147D71" font-size="24" font-weight="700" text-anchor="start" letter-spacing="1.2">03  COLLECT EVIDENCE</text>
+<text x="204" y="685" fill="#17323D" font-size="32" font-weight="700" text-anchor="start">Tests, screenshots, logs, or traces.</text>
+<path d="M540 380 V401" fill="none" stroke="#147D71" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M540 562 V583" fill="none" stroke="#147D71" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M540 754 V775" fill="none" stroke="#147D71" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="170" y="784" width="740" height="198" rx="26" fill="#F8ECCE" stroke="none" stroke-width="2"/>
+<text x="204" y="829" fill="#986621" font-size="24" font-weight="700" text-anchor="start" letter-spacing="1.2">04  APPLY HUMAN JUDGMENT</text>
+<text x="204" y="883" fill="#17323D" font-size="33" font-weight="700" text-anchor="start">What did the checks prove?</text>
+<text x="204" y="933" fill="#17323D" font-size="33" font-weight="700" text-anchor="start">What could they still miss?</text>
+<path d="M170 877 H105 V295 H157" fill="none" stroke="#147D71" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="70" y="653" fill="#147D71" font-size="26" font-weight="700" text-anchor="middle" transform="rotate(-90 70 653)">REVISE THE WORK OR THE CHECKS</text>
+<path d="M540 990 V1024" fill="none" stroke="#147D71" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="170" y="1037" width="740" height="128" rx="26" fill="#17323D" stroke="none" stroke-width="2"/>
+<text x="540" y="1075" fill="#B6DBD2" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="1">ENOUGH EVIDENCE FOR THE STAKES?</text>
+<text x="540" y="1125" fill="#FFFFFF" font-size="33" font-weight="700" text-anchor="middle">Ship — and own the outcome.</text>
+<text x="540" y="1200" fill="#536871" font-size="25" font-weight="400" text-anchor="middle">A passing check proves only what that check tested.</text>
+<path d="M60 1233 H940" fill="none" stroke="#B7C8C5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="1269" fill="#536871" font-size="19" font-weight="700" text-anchor="start" letter-spacing="2">STORY ATLAS</text>
+<text x="940" y="1269" fill="#536871" font-size="19" font-weight="400" text-anchor="end">Conceptual teaching aid · no guarantee implied</text>
+</g></svg>

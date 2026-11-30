@@ -1,0 +1,1126 @@
+{
+  "slug": "critical-thinking-when-agents-do-the-work",
+  "title": "Critical thinking when agents do the work",
+  "subtitle": "An essay by Addy Osmani on judgment, verification, and accountability. Reading note: the complete supplied copy is preserved, including gaps where linked words were missing. The illustrations and practice activities were added for this lesson.",
+  "description": "Read the complete supplied essay about staying intellectually involved while AI agents do the work. Explore delegation, evidence, assumptions, prompt quality, and accountability, with original visual guides, Armenian vocabulary, grammar, and professional speaking practice. The pasted copy contains missing linked words; those gaps are preserved and the source links are provided.",
+  "category": "Technology & critical thinking",
+  "level": "B2–C1",
+  "language": "en",
+  "estimatedMinutes": 20,
+  "tags": [
+    "AI agents",
+    "Critical thinking",
+    "Professional English",
+    "Software engineering",
+    "Verification",
+    "Accountability",
+    "Decision-making"
+  ],
+  "createdAt": "2026-11-30T14:53:54.785Z",
+  "originalMarkdown": "# Critical thinking when agents do the work\n\n · 3 Nov\n\nBack in the day, critical thinking was taught as approaching new info with humble curiosity and a healthy dose of skepticism - take in different views, form your own opinion. Still true, but increasingly, nothing in my day-to-day forces critical thinking on me now that so much of my work runs through agents. For the engineers and product people who have fully bought into agentic workflows (running multiple sessions in parallel and expecting the models to improve), I'm here to say: I'm a big fan of these tools. I'm not writing this to advocate for less agentic workflows.\n\nMy goal is to help you maintain critical thinking in a world where it's easy to offload anything to an agent.\n\nIn the past, most of our cognitive and aesthetic processing happened in the space between question and answer. That space is now measured in seconds. The more you use agentic workflows, the more difficult it becomes (though not in the way I think people expected): as the models improve, the percentage of obvious errors is lower. Many (most?) outputs will be well-written and mostly correct, but they won't demand a second look.\n\nEven if you are running many agents at a time, you still only have one pair of eyes on the outputs.\n\nYou have to build critical thinking into your day, because by default nothing will do it for you.\n\nPart of the reason it's hard to self-correct for this is that agentic workflows are pleasant. Getting fast, pleasant, often-correct answers is refreshing in a busy day, but that's also why it's easy to relax your vigilance.\n\n## Offloading, deferral and surrender\n\nWhen discussing this with people, I describe it as a spectrum:\n\nAt the top: cognitive offloading, the act of delegating tasks to the AI, but maintaining ownership of the result. I do this all day. You should, too. In the middle: deferral, where the output of the tool becomes your new input; the result has ceased to be a hypothesis. At the bottom:  - the AI's output quietly becomes your own, you feel no need to check it.\n\nCognitive surrender is a term coined by  at Wharton. It fits neatly what I've been seeing: as trust (or laziness) increases, people drift down the spectrum. The transition is rarely observed, because the steps are each gradual and seem reasonable. You read the last answer well, so you skim the next one. You just scan the skeleton of the one after that. Then you get asked about a line and can't explain it, even with your agent's help.\n\nThat's cognitive surrender. It's how cognitive debt accumulates. It's usually discovered when you try to apply a mental model of the system and it doesn't exist.  has written about how this shows up in teams as an eroding understanding of a shared system theory. I've written about the code equivalent,  (a term coined by Jeremy Twei). In the moment, it's completely invisible. The codebase looks pristine and the tests pass. It doesn't become obvious until you have to make a change to the system and realize that nobody understands it anymore. The same applies when you've read the table of contents of a strategy doc or spec and signed off on it.\n\nTo be clear, I'm not advocating for the impossible. It's impossible to maintain the full mental model of a large modern codebase. that they rebuild understanding on demand: when they need to understand a part, they ask Claude to explain that slice, rather than holding the full model in their heads. As I've, this sort of debt is more recoverable than most engineers expect. You don't need to maintain the full model as long as you can rebuild it locally as needed. You just need to know what you don't have.\n\nWhere the stakes are low, feel free to delegate entirely. When you can't explain the answer to a question, even by way of your agent, you've ceded ownership.\n\nThis isn't always a problem, either. Just recently, I was recording a course and had to select one out of three similarly-rated hotels to use as a recording location. I didn't have time to manually review all the reviews, so I delegated the decision to an AI. It worked, and I'd do the same thing again. However, I wouldn't do that when deciding how to invest our money, how to advise our kids on their careers, or at work: what we should build, what changes affect what users, whether it's safe to ship. Take the handoff where being wrong is cheap, keep the reasoning where others will have to deal with the consequences.\n\n## The questions I ask myself\n\nWhen I didn't know what I thought, I'd usually go back to a basic list of questions like these: How do I know that I'm working on the right problem? How do I know that I'm solving it the right way? Is there evidence that supports my conclusion? How do I know that I'm finished? Most times, this is just . When written out, it looks absurdly child-like, but it forces you to think in terms of categories that you'd otherwise ignore. These days, it's too easy to simply skip all of this and ask your agent what it thinks you should do. These are the new versions of these questions that I ask myself now.\n\n- Did I formulate a hypothesis before asking? Before I run an agent on any non-trivial task, I write down, even just in my head, what I think the answer might be. It's OK if it's a bad guess. You're always welcome to change your mind in light of new information. Once you've read a well-written response, though, it's hard to imagine any other possibility. If you have no guidance whatsoever, ask for what Thariq Shihipar calls a : give the model what you know and have it find your unknown unknowns.\n- Am I asking it to help me think or to offload thinking from me? Both are OK, as long as you know which one you're doing.\n- What would have to be true for this to be wrong? Then go find out. A model's self-assessment of confidence is much less valuable than an actual test you can perform, so give it one.\n- Have I heard the counter argument from a different angle? When I've taken a hard stance on something that's somewhat open-ended, I'll ask more than one model to argue the opposite side, then review the output and form my own opinion. This takes longer, but I end up knowing much more about the subject.\n- Would I bet on this in front of the person who has to maintain it? This applies to code and to anything else that you're delivering. I believe that this is the bar for answerability.\n- What am I no longer practicing? Maybe it's some of the routine debugging. I'm OK with letting some of that go, but I want it to be intentional.\n\n## Verification as a habit\n\nI've been writing a lot about verification lately because I believe that . When you give an agent the means to verify what it's doing, whether that be by way of end-to-end tests, property tests, or by way of actual app interactions, it can make a change, run the verification test, read the output, and attempt again all before you've looked at anything. This is what Boris Cherny calls  and I believe that this is one of the most critical components of achieving great results. Rather than reading every line, you'll be building these loops and reviewing the evidence.\n\nYou can also surrender verification. \"Is there evidence that supports my conclusion?\" becomes \"Did the check turn green?\" Agents make it so cheap to create tests that you'll see a lot of green, and you could have a passing test that doesn't catch a broken feature. If the test is written with the same mistake as the feature, it'll pass. And a green check only conveys one property. It's too easy to imagine it covers everything.\n\nWhen a check goes green, ask what it proved. Then ask what it didn't.\n\nDefine \"verified\" upfront, because post-facto, you'll rationalize any outcome.\n\nThe finish line for agent work should be something tangible: a test passing, a screenshot, a log or trace. This ensures that the criteria for finishing the work is factual, and not up for interpretation (and surrender) based on something like \"it looks like it's done.\" When you receive a finish notification from an agent, before you look at the summary, first review the code snippet of the command executed and its output.\n\nClaude Code can also self-critique (via a subagent in a fresh context) its own work as a sanity check, and it's worth baking that into the loop so it runs every time, not just when you remember. I still ask at the end \"Did I miss anything?\" That sounds silly, but so often, when I finish some complex feature work using a frontier model, look at it, review it, and then ask, \"Did I miss anything?\" It will then come back with two or three more things. That's why I always ask.\n\nNone of this needs to be the norm, of course; knowing when to go deep is a skill. My favorite rule of thumb from our  is: \"If you can't say what the checks would miss, ask for a real review rather than a quick approval.\"\n\nThis applies beyond code as well. If an agent has synthesized fifty customer calls for you, or a competitive analysis, check a couple of the source documents to make sure the summary is accurate. Check a number that your recommendation depends on to make sure it's being calculated correctly.\n\nAgents have made verification cheap to set up. What's difficult for you is knowing what good verification looks like.\n\n## Actually paying attention to what's generated\n\nSay an agent gives you a 600-line PR. You roughly look at the structure. You don't read every line. The variable names look reasonable and the tests pass, so you approve it. But somewhere in the middle there's a subtle ordering change in a transaction boundary, or a flipped default on an edge case you never thought about. You did review it, I guess, but only for what you already knew you'd find.\n\nWriting code and reviewing it are different skills, and . So read the diff as if the AI didn't write it, and then look past the diff at what the agent decided. Over a long session it makes a lot of small decisions for you: the defaults, what's out of scope, which requirement it reinterprets when two of them clash.\n\nYou won't see any of that in a summary that says everything went well, so ask it to list the decisions and assumptions it made. Then quiz yourself. Pick a few lines at random and ask, what about this line? What about that one? For a document, close it and try to write out the main argument from memory. Some have a habit I like for long sessions: have Claude write a report on the change, and then give you a quiz at the bottom, where the rule is\n\nUnderstand what you're shipping well enough to defend it. Because at some point, someone could ask.\n\nAgents can also guard your attention. For example, I have an open source project that receives a lot of pull requests. I'll use agents to help determine what's incoming, what's contrary to our guidelines, and where my attention is likely required. I rarely let the agents self-determine this, but they can narrow it down to where I should focus my attention, and then I can actually think about whether these changes are solving the right problem in the right way.\n\nThen there's volume, and you have to be honest with yourself about it. I've called this . It's the gap between what your agents generate and what you'd feel comfortable putting your name on. If finished work is piling up faster than you can get through it, another session won't help until you've fixed that: tighten the checks so less of it needs you, or slow down.\n\nWhen you're producing more than you can stand behind, you're no longer reviewing. You're hoping.\n\n## Quality in, quality out\n\nThe human mental model is still involved, but instead of in the middle, it's at the front and end. You're putting your energy into the front-end of the task description and context, as well as the back-end of reviewing the output. This is why good input is so important to the quality of output, and I view good prompting as a critical thinking skill.\n\nHistorically, if you made a non-specific request, someone would challenge it, and you might realize, \"Oh wait, I actually didn't figure this out.\" An agent often won't stop you there. It fills in what you left out and hands back something that looks done, even though the idea behind it is still fuzzy. I've written about this as , the implicit goals, constraints and rationale that may exist in artifacts you didn't write. Unlike other kinds of debt, nobody else can fix this one for you. The intent has to come from you.\n\nYour prompt is a reflection of your understanding of the problem, and if you can't express it clearly, it may not be clear in your own mind.\n\nWrite your own request brief in your own words before you ask for help. Describe the audience, out-of-scope items, and the definition of done. When your second round of corrections hasn't got you there, stop tweaking and rewrite your prompt.\n\nYou can have the agent help you with this too. I like the distinction Andy Clark makes between delegating to an AI system and  with it. In the latter case, you're in a virtuous cycle of mutual amplification: your prompts sharpen your output, sharpen your next prompt and sharpen your mental model of the problem. If it's not clear, ask the agent to interview you about what it doesn't understand. If you close the session having refined your own mental model, that's a sign of success.\n\nAlso be careful about the input. It's easy for each agent to just pass the previous agent's summary into its context, and before long the third agent hasn't read the original document.\n\nYou also need your own standards for output. I've played around with AI in lots of different creative mediums, and most of it never gets shown because it doesn't meet my standards. Things are all coming out nicely formatted and confident, so polish is no longer a useful signal.\n\nAI may have made it faster to produce, but if I wouldn't feel comfortable attributing the output to myself, I won't output it.\n\nWhen something doesn't meet your standards, note why in shared config, a hook or a test so that it doesn't happen again. That's how , and noting why something didn't make the cut is good practice on its own.\n\n## \"But the models will be better at this than me\"\n\nIf you're as bullish on the future of this space as many people around me are, you've probably had this thought for a couple of sections. In a year or two, the model will be able to detect what I'd be able to detect, so why bother maintaining the skill?\n\nYou may be right on a lot of that detection, and I've been arguing for increasingly pushing detection to agents myself. But here's why I think it still matters: at the end of the day, someone is responsible for what ships. Regardless of how much AI helped, .\n\nThe question of how much to trust an agent for any given task is itself a judgment call. Part of staying calibrated is reviewing the work, because what the models get wrong keeps changing. Anthropic's own research on its engineers and researchers  as the paradox of supervision: \"supervising Claude requires the very coding skills that may atrophy from AI overuse.\"\n\nThese are some of the things that matter most to me and that a better model won't solve: what are you building, why is it worth it, who does it impact and what are you willing to sacrifice? Those are all questions you need to answer. An agent can be helpful in working them through, and I would like it to be, but ultimately they're still yours.\n\nYou may offload the work and much of the auditing, but not the accountability.\n\n## Practices for the everyday\n\nYou don't need to do all this rigorously. Just plug in what works for your workflow.\n\nOnce a week, write a bit of code without an agent, or do one real thing that would suck if you forgot how to do it. (I've , but I don't mean it as a moral one.) Once a month, write down what you've stopped doing and decide which of those you're okay not doing.  remains as valid as ever: How lost would you be if AI didn't exist?\n\nIf something is above your comprehension, go learn it. If I'm writing and I run into a phrase I haven't seen before, I could Google a one-line explanation and include it. I prefer to do a little research to properly understand it, so I can see where it fits.\n\nChecking the machine properly is real work, and pretending otherwise is how teams end up not doing it. It isn't free, so schedule it as a line item and you'll actually get it done.\n\nSkills that you stop exercising are going to go away, and probably faster than you might guess. Keep doing the ones you're not willing to let go.\n\n## What to bring with you\n\n- Be intentional. An agent can quiz you, interview you and show you its evidence, but only if you set that up. So set it up.\n- Be honest about your place on the spectrum. If you can't explain the answer, even with an agent's help, you've surrendered it.\n- Have a hypothesis. Formulate one before asking, even if it's bad.\n- A green check means one thing. What did it check? What did it not check?\n- Look for evidence. Read what it ran and what it returned before reading the summary.\n- Read to know what decisions it made. What did it decide for you?\n- Craft your prompt. How you write what you prompt shows how much you understood the problem.\n- Set a bar, and stick to it. If you wouldn't put your name on it, it doesn't go out.\n\nKeep yourself in the game by manually applying the skills that matter. One thing you could do: Before you ask, write down what you think will happen, and after the agent is done, write down one thing it didn't check. Let me know if that changes the way you read the output. Think independently. Ask better questions. Take responsibility for the outcome.\n",
+  "sections": [
+    {
+      "id": "introduction",
+      "title": "Critical thinking in an agentic workflow",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": " · 3 Nov"
+        },
+        {
+          "type": "paragraph",
+          "text": "Back in the day, critical thinking was taught as approaching new info with humble curiosity and a healthy dose of skepticism - take in different views, form your own opinion. Still true, but increasingly, nothing in my day-to-day forces critical thinking on me now that so much of my work runs through agents. For the engineers and product people who have fully bought into agentic workflows (running multiple sessions in parallel and expecting the models to improve), I'm here to say: I'm a big fan of these tools. I'm not writing this to advocate for less agentic workflows."
+        },
+        {
+          "type": "paragraph",
+          "text": "My goal is to help you maintain critical thinking in a world where it's easy to offload anything to an agent."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the past, most of our cognitive and aesthetic processing happened in the space between question and answer. That space is now measured in seconds. The more you use agentic workflows, the more difficult it becomes (though not in the way I think people expected): as the models improve, the percentage of obvious errors is lower. Many (most?) outputs will be well-written and mostly correct, but they won't demand a second look."
+        },
+        {
+          "type": "paragraph",
+          "text": "Even if you are running many agents at a time, you still only have one pair of eyes on the outputs."
+        },
+        {
+          "type": "paragraph",
+          "text": "You have to build critical thinking into your day, because by default nothing will do it for you."
+        },
+        {
+          "type": "paragraph",
+          "text": "Part of the reason it's hard to self-correct for this is that agentic workflows are pleasant. Getting fast, pleasant, often-correct answers is refreshing in a busy day, but that's also why it's easy to relax your vigilance."
+        }
+      ],
+      "paragraphs": [
+        " · 3 Nov",
+        "Back in the day, critical thinking was taught as approaching new info with humble curiosity and a healthy dose of skepticism - take in different views, form your own opinion. Still true, but increasingly, nothing in my day-to-day forces critical thinking on me now that so much of my work runs through agents. For the engineers and product people who have fully bought into agentic workflows (running multiple sessions in parallel and expecting the models to improve), I'm here to say: I'm a big fan of these tools. I'm not writing this to advocate for less agentic workflows.",
+        "My goal is to help you maintain critical thinking in a world where it's easy to offload anything to an agent.",
+        "In the past, most of our cognitive and aesthetic processing happened in the space between question and answer. That space is now measured in seconds. The more you use agentic workflows, the more difficult it becomes (though not in the way I think people expected): as the models improve, the percentage of obvious errors is lower. Many (most?) outputs will be well-written and mostly correct, but they won't demand a second look.",
+        "Even if you are running many agents at a time, you still only have one pair of eyes on the outputs.",
+        "You have to build critical thinking into your day, because by default nothing will do it for you.",
+        "Part of the reason it's hard to self-correct for this is that agentic workflows are pleasant. Getting fast, pleasant, often-correct answers is refreshing in a busy day, but that's also why it's easy to relax your vigilance."
+      ],
+      "sourceIds": [
+        "osmani-original"
+      ]
+    },
+    {
+      "id": "offloading-deferral-surrender",
+      "title": "Offloading, deferral and surrender",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When discussing this with people, I describe it as a spectrum:"
+        },
+        {
+          "type": "paragraph",
+          "text": "At the top: cognitive offloading, the act of delegating tasks to the AI, but maintaining ownership of the result. I do this all day. You should, too. In the middle: deferral, where the output of the tool becomes your new input; the result has ceased to be a hypothesis. At the bottom:  - the AI's output quietly becomes your own, you feel no need to check it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cognitive surrender is a term coined by  at Wharton. It fits neatly what I've been seeing: as trust (or laziness) increases, people drift down the spectrum. The transition is rarely observed, because the steps are each gradual and seem reasonable. You read the last answer well, so you skim the next one. You just scan the skeleton of the one after that. Then you get asked about a line and can't explain it, even with your agent's help."
+        },
+        {
+          "type": "paragraph",
+          "text": "That's cognitive surrender. It's how cognitive debt accumulates. It's usually discovered when you try to apply a mental model of the system and it doesn't exist.  has written about how this shows up in teams as an eroding understanding of a shared system theory. I've written about the code equivalent,  (a term coined by Jeremy Twei). In the moment, it's completely invisible. The codebase looks pristine and the tests pass. It doesn't become obvious until you have to make a change to the system and realize that nobody understands it anymore. The same applies when you've read the table of contents of a strategy doc or spec and signed off on it."
+        },
+        {
+          "type": "paragraph",
+          "text": "To be clear, I'm not advocating for the impossible. It's impossible to maintain the full mental model of a large modern codebase. that they rebuild understanding on demand: when they need to understand a part, they ask Claude to explain that slice, rather than holding the full model in their heads. As I've, this sort of debt is more recoverable than most engineers expect. You don't need to maintain the full model as long as you can rebuild it locally as needed. You just need to know what you don't have."
+        },
+        {
+          "type": "paragraph",
+          "text": "Where the stakes are low, feel free to delegate entirely. When you can't explain the answer to a question, even by way of your agent, you've ceded ownership."
+        },
+        {
+          "type": "paragraph",
+          "text": "This isn't always a problem, either. Just recently, I was recording a course and had to select one out of three similarly-rated hotels to use as a recording location. I didn't have time to manually review all the reviews, so I delegated the decision to an AI. It worked, and I'd do the same thing again. However, I wouldn't do that when deciding how to invest our money, how to advise our kids on their careers, or at work: what we should build, what changes affect what users, whether it's safe to ship. Take the handoff where being wrong is cheap, keep the reasoning where others will have to deal with the consequences."
+        }
+      ],
+      "paragraphs": [
+        "When discussing this with people, I describe it as a spectrum:",
+        "At the top: cognitive offloading, the act of delegating tasks to the AI, but maintaining ownership of the result. I do this all day. You should, too. In the middle: deferral, where the output of the tool becomes your new input; the result has ceased to be a hypothesis. At the bottom:  - the AI's output quietly becomes your own, you feel no need to check it.",
+        "Cognitive surrender is a term coined by  at Wharton. It fits neatly what I've been seeing: as trust (or laziness) increases, people drift down the spectrum. The transition is rarely observed, because the steps are each gradual and seem reasonable. You read the last answer well, so you skim the next one. You just scan the skeleton of the one after that. Then you get asked about a line and can't explain it, even with your agent's help.",
+        "That's cognitive surrender. It's how cognitive debt accumulates. It's usually discovered when you try to apply a mental model of the system and it doesn't exist.  has written about how this shows up in teams as an eroding understanding of a shared system theory. I've written about the code equivalent,  (a term coined by Jeremy Twei). In the moment, it's completely invisible. The codebase looks pristine and the tests pass. It doesn't become obvious until you have to make a change to the system and realize that nobody understands it anymore. The same applies when you've read the table of contents of a strategy doc or spec and signed off on it.",
+        "To be clear, I'm not advocating for the impossible. It's impossible to maintain the full mental model of a large modern codebase. that they rebuild understanding on demand: when they need to understand a part, they ask Claude to explain that slice, rather than holding the full model in their heads. As I've, this sort of debt is more recoverable than most engineers expect. You don't need to maintain the full model as long as you can rebuild it locally as needed. You just need to know what you don't have.",
+        "Where the stakes are low, feel free to delegate entirely. When you can't explain the answer to a question, even by way of your agent, you've ceded ownership.",
+        "This isn't always a problem, either. Just recently, I was recording a course and had to select one out of three similarly-rated hotels to use as a recording location. I didn't have time to manually review all the reviews, so I delegated the decision to an AI. It worked, and I'd do the same thing again. However, I wouldn't do that when deciding how to invest our money, how to advise our kids on their careers, or at work: what we should build, what changes affect what users, whether it's safe to ship. Take the handoff where being wrong is cheap, keep the reasoning where others will have to deal with the consequences."
+      ],
+      "sourceIds": [
+        "osmani-original",
+        "wharton-cognitive-surrender"
+      ]
+    },
+    {
+      "id": "questions-to-ask",
+      "title": "The questions I ask myself",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When I didn't know what I thought, I'd usually go back to a basic list of questions like these: How do I know that I'm working on the right problem? How do I know that I'm solving it the right way? Is there evidence that supports my conclusion? How do I know that I'm finished? Most times, this is just . When written out, it looks absurdly child-like, but it forces you to think in terms of categories that you'd otherwise ignore. These days, it's too easy to simply skip all of this and ask your agent what it thinks you should do. These are the new versions of these questions that I ask myself now."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Did I formulate a hypothesis before asking? Before I run an agent on any non-trivial task, I write down, even just in my head, what I think the answer might be. It's OK if it's a bad guess. You're always welcome to change your mind in light of new information. Once you've read a well-written response, though, it's hard to imagine any other possibility. If you have no guidance whatsoever, ask for what Thariq Shihipar calls a : give the model what you know and have it find your unknown unknowns.",
+            "Am I asking it to help me think or to offload thinking from me? Both are OK, as long as you know which one you're doing.",
+            "What would have to be true for this to be wrong? Then go find out. A model's self-assessment of confidence is much less valuable than an actual test you can perform, so give it one.",
+            "Have I heard the counter argument from a different angle? When I've taken a hard stance on something that's somewhat open-ended, I'll ask more than one model to argue the opposite side, then review the output and form my own opinion. This takes longer, but I end up knowing much more about the subject.",
+            "Would I bet on this in front of the person who has to maintain it? This applies to code and to anything else that you're delivering. I believe that this is the bar for answerability.",
+            "What am I no longer practicing? Maybe it's some of the routine debugging. I'm OK with letting some of that go, but I want it to be intentional."
+          ]
+        }
+      ],
+      "paragraphs": [
+        "When I didn't know what I thought, I'd usually go back to a basic list of questions like these: How do I know that I'm working on the right problem? How do I know that I'm solving it the right way? Is there evidence that supports my conclusion? How do I know that I'm finished? Most times, this is just . When written out, it looks absurdly child-like, but it forces you to think in terms of categories that you'd otherwise ignore. These days, it's too easy to simply skip all of this and ask your agent what it thinks you should do. These are the new versions of these questions that I ask myself now."
+      ],
+      "bullets": [
+        "Did I formulate a hypothesis before asking? Before I run an agent on any non-trivial task, I write down, even just in my head, what I think the answer might be. It's OK if it's a bad guess. You're always welcome to change your mind in light of new information. Once you've read a well-written response, though, it's hard to imagine any other possibility. If you have no guidance whatsoever, ask for what Thariq Shihipar calls a : give the model what you know and have it find your unknown unknowns.",
+        "Am I asking it to help me think or to offload thinking from me? Both are OK, as long as you know which one you're doing.",
+        "What would have to be true for this to be wrong? Then go find out. A model's self-assessment of confidence is much less valuable than an actual test you can perform, so give it one.",
+        "Have I heard the counter argument from a different angle? When I've taken a hard stance on something that's somewhat open-ended, I'll ask more than one model to argue the opposite side, then review the output and form my own opinion. This takes longer, but I end up knowing much more about the subject.",
+        "Would I bet on this in front of the person who has to maintain it? This applies to code and to anything else that you're delivering. I believe that this is the bar for answerability.",
+        "What am I no longer practicing? Maybe it's some of the routine debugging. I'm OK with letting some of that go, but I want it to be intentional."
+      ],
+      "sourceIds": [
+        "osmani-original"
+      ]
+    },
+    {
+      "id": "verification-as-a-habit",
+      "title": "Verification as a habit",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "I've been writing a lot about verification lately because I believe that . When you give an agent the means to verify what it's doing, whether that be by way of end-to-end tests, property tests, or by way of actual app interactions, it can make a change, run the verification test, read the output, and attempt again all before you've looked at anything. This is what Boris Cherny calls  and I believe that this is one of the most critical components of achieving great results. Rather than reading every line, you'll be building these loops and reviewing the evidence."
+        },
+        {
+          "type": "paragraph",
+          "text": "You can also surrender verification. \"Is there evidence that supports my conclusion?\" becomes \"Did the check turn green?\" Agents make it so cheap to create tests that you'll see a lot of green, and you could have a passing test that doesn't catch a broken feature. If the test is written with the same mistake as the feature, it'll pass. And a green check only conveys one property. It's too easy to imagine it covers everything."
+        },
+        {
+          "type": "paragraph",
+          "text": "When a check goes green, ask what it proved. Then ask what it didn't."
+        },
+        {
+          "type": "paragraph",
+          "text": "Define \"verified\" upfront, because post-facto, you'll rationalize any outcome."
+        },
+        {
+          "type": "paragraph",
+          "text": "The finish line for agent work should be something tangible: a test passing, a screenshot, a log or trace. This ensures that the criteria for finishing the work is factual, and not up for interpretation (and surrender) based on something like \"it looks like it's done.\" When you receive a finish notification from an agent, before you look at the summary, first review the code snippet of the command executed and its output."
+        },
+        {
+          "type": "paragraph",
+          "text": "Claude Code can also self-critique (via a subagent in a fresh context) its own work as a sanity check, and it's worth baking that into the loop so it runs every time, not just when you remember. I still ask at the end \"Did I miss anything?\" That sounds silly, but so often, when I finish some complex feature work using a frontier model, look at it, review it, and then ask, \"Did I miss anything?\" It will then come back with two or three more things. That's why I always ask."
+        },
+        {
+          "type": "paragraph",
+          "text": "None of this needs to be the norm, of course; knowing when to go deep is a skill. My favorite rule of thumb from our  is: \"If you can't say what the checks would miss, ask for a real review rather than a quick approval.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "This applies beyond code as well. If an agent has synthesized fifty customer calls for you, or a competitive analysis, check a couple of the source documents to make sure the summary is accurate. Check a number that your recommendation depends on to make sure it's being calculated correctly."
+        },
+        {
+          "type": "paragraph",
+          "text": "Agents have made verification cheap to set up. What's difficult for you is knowing what good verification looks like."
+        }
+      ],
+      "paragraphs": [
+        "I've been writing a lot about verification lately because I believe that . When you give an agent the means to verify what it's doing, whether that be by way of end-to-end tests, property tests, or by way of actual app interactions, it can make a change, run the verification test, read the output, and attempt again all before you've looked at anything. This is what Boris Cherny calls  and I believe that this is one of the most critical components of achieving great results. Rather than reading every line, you'll be building these loops and reviewing the evidence.",
+        "You can also surrender verification. \"Is there evidence that supports my conclusion?\" becomes \"Did the check turn green?\" Agents make it so cheap to create tests that you'll see a lot of green, and you could have a passing test that doesn't catch a broken feature. If the test is written with the same mistake as the feature, it'll pass. And a green check only conveys one property. It's too easy to imagine it covers everything.",
+        "When a check goes green, ask what it proved. Then ask what it didn't.",
+        "Define \"verified\" upfront, because post-facto, you'll rationalize any outcome.",
+        "The finish line for agent work should be something tangible: a test passing, a screenshot, a log or trace. This ensures that the criteria for finishing the work is factual, and not up for interpretation (and surrender) based on something like \"it looks like it's done.\" When you receive a finish notification from an agent, before you look at the summary, first review the code snippet of the command executed and its output.",
+        "Claude Code can also self-critique (via a subagent in a fresh context) its own work as a sanity check, and it's worth baking that into the loop so it runs every time, not just when you remember. I still ask at the end \"Did I miss anything?\" That sounds silly, but so often, when I finish some complex feature work using a frontier model, look at it, review it, and then ask, \"Did I miss anything?\" It will then come back with two or three more things. That's why I always ask.",
+        "None of this needs to be the norm, of course; knowing when to go deep is a skill. My favorite rule of thumb from our  is: \"If you can't say what the checks would miss, ask for a real review rather than a quick approval.\"",
+        "This applies beyond code as well. If an agent has synthesized fifty customer calls for you, or a competitive analysis, check a couple of the source documents to make sure the summary is accurate. Check a number that your recommendation depends on to make sure it's being calculated correctly.",
+        "Agents have made verification cheap to set up. What's difficult for you is knowing what good verification looks like."
+      ],
+      "sourceIds": [
+        "osmani-original"
+      ]
+    },
+    {
+      "id": "paying-attention",
+      "title": "Actually paying attention to what's generated",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Say an agent gives you a 600-line PR. You roughly look at the structure. You don't read every line. The variable names look reasonable and the tests pass, so you approve it. But somewhere in the middle there's a subtle ordering change in a transaction boundary, or a flipped default on an edge case you never thought about. You did review it, I guess, but only for what you already knew you'd find."
+        },
+        {
+          "type": "paragraph",
+          "text": "Writing code and reviewing it are different skills, and . So read the diff as if the AI didn't write it, and then look past the diff at what the agent decided. Over a long session it makes a lot of small decisions for you: the defaults, what's out of scope, which requirement it reinterprets when two of them clash."
+        },
+        {
+          "type": "paragraph",
+          "text": "You won't see any of that in a summary that says everything went well, so ask it to list the decisions and assumptions it made. Then quiz yourself. Pick a few lines at random and ask, what about this line? What about that one? For a document, close it and try to write out the main argument from memory. Some have a habit I like for long sessions: have Claude write a report on the change, and then give you a quiz at the bottom, where the rule is"
+        },
+        {
+          "type": "paragraph",
+          "text": "Understand what you're shipping well enough to defend it. Because at some point, someone could ask."
+        },
+        {
+          "type": "paragraph",
+          "text": "Agents can also guard your attention. For example, I have an open source project that receives a lot of pull requests. I'll use agents to help determine what's incoming, what's contrary to our guidelines, and where my attention is likely required. I rarely let the agents self-determine this, but they can narrow it down to where I should focus my attention, and then I can actually think about whether these changes are solving the right problem in the right way."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then there's volume, and you have to be honest with yourself about it. I've called this . It's the gap between what your agents generate and what you'd feel comfortable putting your name on. If finished work is piling up faster than you can get through it, another session won't help until you've fixed that: tighten the checks so less of it needs you, or slow down."
+        },
+        {
+          "type": "paragraph",
+          "text": "When you're producing more than you can stand behind, you're no longer reviewing. You're hoping."
+        }
+      ],
+      "paragraphs": [
+        "Say an agent gives you a 600-line PR. You roughly look at the structure. You don't read every line. The variable names look reasonable and the tests pass, so you approve it. But somewhere in the middle there's a subtle ordering change in a transaction boundary, or a flipped default on an edge case you never thought about. You did review it, I guess, but only for what you already knew you'd find.",
+        "Writing code and reviewing it are different skills, and . So read the diff as if the AI didn't write it, and then look past the diff at what the agent decided. Over a long session it makes a lot of small decisions for you: the defaults, what's out of scope, which requirement it reinterprets when two of them clash.",
+        "You won't see any of that in a summary that says everything went well, so ask it to list the decisions and assumptions it made. Then quiz yourself. Pick a few lines at random and ask, what about this line? What about that one? For a document, close it and try to write out the main argument from memory. Some have a habit I like for long sessions: have Claude write a report on the change, and then give you a quiz at the bottom, where the rule is",
+        "Understand what you're shipping well enough to defend it. Because at some point, someone could ask.",
+        "Agents can also guard your attention. For example, I have an open source project that receives a lot of pull requests. I'll use agents to help determine what's incoming, what's contrary to our guidelines, and where my attention is likely required. I rarely let the agents self-determine this, but they can narrow it down to where I should focus my attention, and then I can actually think about whether these changes are solving the right problem in the right way.",
+        "Then there's volume, and you have to be honest with yourself about it. I've called this . It's the gap between what your agents generate and what you'd feel comfortable putting your name on. If finished work is piling up faster than you can get through it, another session won't help until you've fixed that: tighten the checks so less of it needs you, or slow down.",
+        "When you're producing more than you can stand behind, you're no longer reviewing. You're hoping."
+      ],
+      "sourceIds": [
+        "osmani-original"
+      ]
+    },
+    {
+      "id": "quality-in-quality-out",
+      "title": "Quality in, quality out",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The human mental model is still involved, but instead of in the middle, it's at the front and end. You're putting your energy into the front-end of the task description and context, as well as the back-end of reviewing the output. This is why good input is so important to the quality of output, and I view good prompting as a critical thinking skill."
+        },
+        {
+          "type": "paragraph",
+          "text": "Historically, if you made a non-specific request, someone would challenge it, and you might realize, \"Oh wait, I actually didn't figure this out.\" An agent often won't stop you there. It fills in what you left out and hands back something that looks done, even though the idea behind it is still fuzzy. I've written about this as , the implicit goals, constraints and rationale that may exist in artifacts you didn't write. Unlike other kinds of debt, nobody else can fix this one for you. The intent has to come from you."
+        },
+        {
+          "type": "paragraph",
+          "text": "Your prompt is a reflection of your understanding of the problem, and if you can't express it clearly, it may not be clear in your own mind."
+        },
+        {
+          "type": "paragraph",
+          "text": "Write your own request brief in your own words before you ask for help. Describe the audience, out-of-scope items, and the definition of done. When your second round of corrections hasn't got you there, stop tweaking and rewrite your prompt."
+        },
+        {
+          "type": "paragraph",
+          "text": "You can have the agent help you with this too. I like the distinction Andy Clark makes between delegating to an AI system and  with it. In the latter case, you're in a virtuous cycle of mutual amplification: your prompts sharpen your output, sharpen your next prompt and sharpen your mental model of the problem. If it's not clear, ask the agent to interview you about what it doesn't understand. If you close the session having refined your own mental model, that's a sign of success."
+        },
+        {
+          "type": "paragraph",
+          "text": "Also be careful about the input. It's easy for each agent to just pass the previous agent's summary into its context, and before long the third agent hasn't read the original document."
+        },
+        {
+          "type": "paragraph",
+          "text": "You also need your own standards for output. I've played around with AI in lots of different creative mediums, and most of it never gets shown because it doesn't meet my standards. Things are all coming out nicely formatted and confident, so polish is no longer a useful signal."
+        },
+        {
+          "type": "paragraph",
+          "text": "AI may have made it faster to produce, but if I wouldn't feel comfortable attributing the output to myself, I won't output it."
+        },
+        {
+          "type": "paragraph",
+          "text": "When something doesn't meet your standards, note why in shared config, a hook or a test so that it doesn't happen again. That's how , and noting why something didn't make the cut is good practice on its own."
+        }
+      ],
+      "paragraphs": [
+        "The human mental model is still involved, but instead of in the middle, it's at the front and end. You're putting your energy into the front-end of the task description and context, as well as the back-end of reviewing the output. This is why good input is so important to the quality of output, and I view good prompting as a critical thinking skill.",
+        "Historically, if you made a non-specific request, someone would challenge it, and you might realize, \"Oh wait, I actually didn't figure this out.\" An agent often won't stop you there. It fills in what you left out and hands back something that looks done, even though the idea behind it is still fuzzy. I've written about this as , the implicit goals, constraints and rationale that may exist in artifacts you didn't write. Unlike other kinds of debt, nobody else can fix this one for you. The intent has to come from you.",
+        "Your prompt is a reflection of your understanding of the problem, and if you can't express it clearly, it may not be clear in your own mind.",
+        "Write your own request brief in your own words before you ask for help. Describe the audience, out-of-scope items, and the definition of done. When your second round of corrections hasn't got you there, stop tweaking and rewrite your prompt.",
+        "You can have the agent help you with this too. I like the distinction Andy Clark makes between delegating to an AI system and  with it. In the latter case, you're in a virtuous cycle of mutual amplification: your prompts sharpen your output, sharpen your next prompt and sharpen your mental model of the problem. If it's not clear, ask the agent to interview you about what it doesn't understand. If you close the session having refined your own mental model, that's a sign of success.",
+        "Also be careful about the input. It's easy for each agent to just pass the previous agent's summary into its context, and before long the third agent hasn't read the original document.",
+        "You also need your own standards for output. I've played around with AI in lots of different creative mediums, and most of it never gets shown because it doesn't meet my standards. Things are all coming out nicely formatted and confident, so polish is no longer a useful signal.",
+        "AI may have made it faster to produce, but if I wouldn't feel comfortable attributing the output to myself, I won't output it.",
+        "When something doesn't meet your standards, note why in shared config, a hook or a test so that it doesn't happen again. That's how , and noting why something didn't make the cut is good practice on its own."
+      ],
+      "sourceIds": [
+        "osmani-original"
+      ]
+    },
+    {
+      "id": "better-models-and-accountability",
+      "title": "\"But the models will be better at this than me\"",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If you're as bullish on the future of this space as many people around me are, you've probably had this thought for a couple of sections. In a year or two, the model will be able to detect what I'd be able to detect, so why bother maintaining the skill?"
+        },
+        {
+          "type": "paragraph",
+          "text": "You may be right on a lot of that detection, and I've been arguing for increasingly pushing detection to agents myself. But here's why I think it still matters: at the end of the day, someone is responsible for what ships. Regardless of how much AI helped, ."
+        },
+        {
+          "type": "paragraph",
+          "text": "The question of how much to trust an agent for any given task is itself a judgment call. Part of staying calibrated is reviewing the work, because what the models get wrong keeps changing. Anthropic's own research on its engineers and researchers  as the paradox of supervision: \"supervising Claude requires the very coding skills that may atrophy from AI overuse.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "These are some of the things that matter most to me and that a better model won't solve: what are you building, why is it worth it, who does it impact and what are you willing to sacrifice? Those are all questions you need to answer. An agent can be helpful in working them through, and I would like it to be, but ultimately they're still yours."
+        },
+        {
+          "type": "paragraph",
+          "text": "You may offload the work and much of the auditing, but not the accountability."
+        }
+      ],
+      "paragraphs": [
+        "If you're as bullish on the future of this space as many people around me are, you've probably had this thought for a couple of sections. In a year or two, the model will be able to detect what I'd be able to detect, so why bother maintaining the skill?",
+        "You may be right on a lot of that detection, and I've been arguing for increasingly pushing detection to agents myself. But here's why I think it still matters: at the end of the day, someone is responsible for what ships. Regardless of how much AI helped, .",
+        "The question of how much to trust an agent for any given task is itself a judgment call. Part of staying calibrated is reviewing the work, because what the models get wrong keeps changing. Anthropic's own research on its engineers and researchers  as the paradox of supervision: \"supervising Claude requires the very coding skills that may atrophy from AI overuse.\"",
+        "These are some of the things that matter most to me and that a better model won't solve: what are you building, why is it worth it, who does it impact and what are you willing to sacrifice? Those are all questions you need to answer. An agent can be helpful in working them through, and I would like it to be, but ultimately they're still yours.",
+        "You may offload the work and much of the auditing, but not the accountability."
+      ],
+      "sourceIds": [
+        "osmani-original",
+        "anthropic-supervision"
+      ]
+    },
+    {
+      "id": "everyday-practices",
+      "title": "Practices for the everyday",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "You don't need to do all this rigorously. Just plug in what works for your workflow."
+        },
+        {
+          "type": "paragraph",
+          "text": "Once a week, write a bit of code without an agent, or do one real thing that would suck if you forgot how to do it. (I've , but I don't mean it as a moral one.) Once a month, write down what you've stopped doing and decide which of those you're okay not doing.  remains as valid as ever: How lost would you be if AI didn't exist?"
+        },
+        {
+          "type": "paragraph",
+          "text": "If something is above your comprehension, go learn it. If I'm writing and I run into a phrase I haven't seen before, I could Google a one-line explanation and include it. I prefer to do a little research to properly understand it, so I can see where it fits."
+        },
+        {
+          "type": "paragraph",
+          "text": "Checking the machine properly is real work, and pretending otherwise is how teams end up not doing it. It isn't free, so schedule it as a line item and you'll actually get it done."
+        },
+        {
+          "type": "paragraph",
+          "text": "Skills that you stop exercising are going to go away, and probably faster than you might guess. Keep doing the ones you're not willing to let go."
+        }
+      ],
+      "paragraphs": [
+        "You don't need to do all this rigorously. Just plug in what works for your workflow.",
+        "Once a week, write a bit of code without an agent, or do one real thing that would suck if you forgot how to do it. (I've , but I don't mean it as a moral one.) Once a month, write down what you've stopped doing and decide which of those you're okay not doing.  remains as valid as ever: How lost would you be if AI didn't exist?",
+        "If something is above your comprehension, go learn it. If I'm writing and I run into a phrase I haven't seen before, I could Google a one-line explanation and include it. I prefer to do a little research to properly understand it, so I can see where it fits.",
+        "Checking the machine properly is real work, and pretending otherwise is how teams end up not doing it. It isn't free, so schedule it as a line item and you'll actually get it done.",
+        "Skills that you stop exercising are going to go away, and probably faster than you might guess. Keep doing the ones you're not willing to let go."
+      ],
+      "sourceIds": [
+        "osmani-original"
+      ]
+    },
+    {
+      "id": "takeaways",
+      "title": "What to bring with you",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Be intentional. An agent can quiz you, interview you and show you its evidence, but only if you set that up. So set it up.",
+            "Be honest about your place on the spectrum. If you can't explain the answer, even with an agent's help, you've surrendered it.",
+            "Have a hypothesis. Formulate one before asking, even if it's bad.",
+            "A green check means one thing. What did it check? What did it not check?",
+            "Look for evidence. Read what it ran and what it returned before reading the summary.",
+            "Read to know what decisions it made. What did it decide for you?",
+            "Craft your prompt. How you write what you prompt shows how much you understood the problem.",
+            "Set a bar, and stick to it. If you wouldn't put your name on it, it doesn't go out."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Keep yourself in the game by manually applying the skills that matter. One thing you could do: Before you ask, write down what you think will happen, and after the agent is done, write down one thing it didn't check. Let me know if that changes the way you read the output. Think independently. Ask better questions. Take responsibility for the outcome."
+        }
+      ],
+      "paragraphs": [
+        "Keep yourself in the game by manually applying the skills that matter. One thing you could do: Before you ask, write down what you think will happen, and after the agent is done, write down one thing it didn't check. Let me know if that changes the way you read the output. Think independently. Ask better questions. Take responsibility for the outcome."
+      ],
+      "bullets": [
+        "Be intentional. An agent can quiz you, interview you and show you its evidence, but only if you set that up. So set it up.",
+        "Be honest about your place on the spectrum. If you can't explain the answer, even with an agent's help, you've surrendered it.",
+        "Have a hypothesis. Formulate one before asking, even if it's bad.",
+        "A green check means one thing. What did it check? What did it not check?",
+        "Look for evidence. Read what it ran and what it returned before reading the summary.",
+        "Read to know what decisions it made. What did it decide for you?",
+        "Craft your prompt. How you write what you prompt shows how much you understood the problem.",
+        "Set a bar, and stick to it. If you wouldn't put your name on it, it doesn't go out."
+      ],
+      "sourceIds": [
+        "osmani-original"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "vocab-cognitive",
+      "term": "cognitive",
+      "forms": [
+        "cognitive"
+      ],
+      "partOfSpeech": "adjective",
+      "definition": "Connected with thinking, understanding, remembering, or learning.",
+      "armenian": "ճանաչողական՝ մտածողության, ըմբռնման և հիշողության հետ կապված",
+      "example": "Writing a short prediction before using an agent keeps me involved in the cognitive work.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/cognitive"
+    },
+    {
+      "id": "vocab-skepticism",
+      "term": "skepticism",
+      "forms": [
+        "skepticism",
+        "scepticism"
+      ],
+      "partOfSpeech": "noun",
+      "definition": "A questioning attitude that asks for good reasons or evidence before accepting a claim.",
+      "armenian": "կասկածամտություն՝ պնդումները հարցադրելու և հիմնավորում պահանջելու մոտեցում",
+      "example": "Healthy skepticism led us to check the original log instead of accepting the summary immediately.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/skepticism"
+    },
+    {
+      "id": "vocab-vigilance",
+      "term": "vigilance",
+      "forms": [
+        "vigilance"
+      ],
+      "partOfSpeech": "noun",
+      "definition": "Careful attention that helps you notice possible problems.",
+      "armenian": "զգոնություն; հնարավոր խնդիրների նկատմամբ ուշադիր վերաբերմունք",
+      "example": "Even a familiar pipeline needs vigilance when a deployment changes its defaults.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/vigilance"
+    },
+    {
+      "id": "vocab-offload",
+      "term": "offload",
+      "forms": [
+        "offload",
+        "offloads",
+        "offloaded",
+        "offloading"
+      ],
+      "partOfSpeech": "verb",
+      "definition": "To transfer a task or burden to another person or system.",
+      "armenian": "առաջադրանքը կամ բեռը ուրիշին փոխանցել",
+      "example": "I offload repetitive log sorting to an agent and review the evidence behind its conclusion.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/offload"
+    },
+    {
+      "id": "vocab-deferral",
+      "term": "deferral",
+      "forms": [
+        "deferral"
+      ],
+      "partOfSpeech": "noun",
+      "definition": "In this article, relying on the tool's judgment so that its output becomes an accepted starting point. In other contexts, this word often means postponement.",
+      "armenian": "այստեղ՝ գործիքի դատողությանն ապավինելը; այլ համատեքստերում՝ հետաձգում",
+      "example": "Deferral begins when I treat the agent's explanation as a fact without asking what supports it.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/defer"
+    },
+    {
+      "id": "vocab-surrender",
+      "term": "surrender",
+      "forms": [
+        "surrender",
+        "surrenders",
+        "surrendered",
+        "surrendering"
+      ],
+      "partOfSpeech": "noun or verb",
+      "definition": "Giving up control; in this article, accepting AI output without feeling a need to understand or check it.",
+      "armenian": "վերահսկողությունից հրաժարում; այստեղ՝ սեփական դատողությունը ԱԲ-ին հանձնելը",
+      "example": "The author describes automatic acceptance without understanding as cognitive surrender.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/surrender"
+    },
+    {
+      "id": "vocab-hypothesis",
+      "term": "hypothesis",
+      "forms": [
+        "hypothesis",
+        "hypotheses"
+      ],
+      "partOfSpeech": "noun",
+      "definition": "A possible explanation or prediction that can be examined using evidence.",
+      "armenian": "վարկած՝ փաստերով ստուգման ենթակա բացատրություն կամ կանխատեսում",
+      "example": "My initial hypothesis was that the deployment failed because the database was unavailable.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/hypothesis"
+    },
+    {
+      "id": "vocab-assumption",
+      "term": "assumption",
+      "forms": [
+        "assumption",
+        "assumptions"
+      ],
+      "partOfSpeech": "noun",
+      "definition": "Something treated as true even though it has not yet been established.",
+      "armenian": "ենթադրություն՝ դեռ չհաստատված, բայց ճշմարիտ համարվող միտք",
+      "example": "The design depends on the assumption that every request has a unique identifier.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/assumption"
+    },
+    {
+      "id": "vocab-evidence",
+      "term": "evidence",
+      "forms": [
+        "evidence"
+      ],
+      "partOfSpeech": "uncountable noun",
+      "definition": "Facts, observations, or records that help support or challenge a claim.",
+      "armenian": "ապացույցներ; պնդումը հիմնավորող կամ հերքող փաստեր",
+      "example": "The timestamps provide evidence that the retries began before the queue filled up.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/evidence"
+    },
+    {
+      "id": "vocab-verification",
+      "term": "verification",
+      "forms": [
+        "verification"
+      ],
+      "partOfSpeech": "noun",
+      "definition": "Checking whether a claim or result satisfies defined requirements.",
+      "armenian": "ստուգում; ճշտության կամ պահանջներին համապատասխանության հաստատում",
+      "example": "Our verification included opening the actual page and testing the upload button.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/verification"
+    },
+    {
+      "id": "vocab-accountability",
+      "term": "accountability",
+      "forms": [
+        "accountability"
+      ],
+      "partOfSpeech": "noun",
+      "definition": "The duty to explain your decisions and accept responsibility for their consequences.",
+      "armenian": "հաշվետվողականություն; որոշումների և դրանց հետևանքների համար պատասխանատվություն կրելու պարտավորություն",
+      "example": "Using an agent does not remove my accountability for approving a release.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/accountability"
+    },
+    {
+      "id": "vocab-rationale",
+      "term": "rationale",
+      "forms": [
+        "rationale",
+        "rationales"
+      ],
+      "partOfSpeech": "noun",
+      "definition": "The reasons that explain why a decision or approach makes sense.",
+      "armenian": "հիմնավորում; որոշման հիմքում ընկած պատճառաբանություն",
+      "example": "Please explain the rationale for disabling retries during an outage.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/rationale"
+    },
+    {
+      "id": "vocab-constraint",
+      "term": "constraint",
+      "forms": [
+        "constraint",
+        "constraints"
+      ],
+      "partOfSpeech": "noun",
+      "definition": "A limit or requirement that restricts the choices available.",
+      "armenian": "սահմանափակում; ընտրությունը սահմանափակող պայման",
+      "example": "A key constraint is that the fix must work without changing the public API.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/constraint"
+    },
+    {
+      "id": "vocab-audit",
+      "term": "audit",
+      "forms": [
+        "audit",
+        "audits",
+        "audited",
+        "auditing"
+      ],
+      "partOfSpeech": "verb",
+      "definition": "To examine something systematically to assess its accuracy or compliance with requirements.",
+      "armenian": "համակարգված կերպով ստուգել; մանրակրկիտ գնահատել",
+      "example": "We asked a second reviewer to audit the assumptions behind the release recommendation.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/audit"
+    },
+    {
+      "id": "vocab-counterargument",
+      "term": "counterargument",
+      "forms": [
+        "counterargument",
+        "counterarguments",
+        "counter argument",
+        "counter arguments"
+      ],
+      "partOfSpeech": "noun",
+      "definition": "A reason or argument that challenges another argument or conclusion.",
+      "armenian": "հակափաստարկ",
+      "example": "A strong counterargument is that our test does not represent a slow network.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/counterargument"
+    },
+    {
+      "id": "vocab-tangible",
+      "term": "tangible",
+      "forms": [
+        "tangible"
+      ],
+      "partOfSpeech": "adjective",
+      "definition": "Concrete and observable, rather than vague or only claimed.",
+      "armenian": "շոշափելի; կոնկրետ և տեսանելի",
+      "example": "A saved trace gives us a tangible record of what the application actually did.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/tangible"
+    },
+    {
+      "id": "vocab-rigorous",
+      "term": "rigorous",
+      "forms": [
+        "rigorous",
+        "rigorously"
+      ],
+      "partOfSpeech": "adjective",
+      "definition": "Very careful, thorough, and demanding in its standards.",
+      "armenian": "խիստ և մանրակրկիտ",
+      "example": "A change to payment calculations deserves a rigorous review.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/rigorous"
+    },
+    {
+      "id": "vocab-intentional",
+      "term": "intentional",
+      "forms": [
+        "intentional",
+        "intentionally"
+      ],
+      "partOfSpeech": "adjective",
+      "definition": "Chosen deliberately, with awareness of the purpose or consequences.",
+      "armenian": "գիտակցված; նպատակադրված",
+      "example": "Letting an agent handle routine formatting was an intentional decision.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/intentional"
+    },
+    {
+      "id": "vocab-implicit",
+      "term": "implicit",
+      "forms": [
+        "implicit",
+        "implicitly"
+      ],
+      "partOfSpeech": "adjective",
+      "definition": "Understood or assumed without being directly stated.",
+      "armenian": "չարտահայտված, բայց ենթադրվող",
+      "example": "The request contained an implicit assumption that mobile users had fast internet.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/implicit"
+    },
+    {
+      "id": "vocab-atrophy",
+      "term": "atrophy",
+      "forms": [
+        "atrophy",
+        "atrophies",
+        "atrophied",
+        "atrophying"
+      ],
+      "partOfSpeech": "verb",
+      "definition": "To weaken or gradually disappear through lack of use; used figuratively here about skills.",
+      "armenian": "չգործածվելու հետևանքով թուլանալ կամ աստիճանաբար կորցվել",
+      "example": "The article asks whether our debugging skills might atrophy if we never use them.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/atrophy"
+    },
+    {
+      "id": "vocab-calibrate",
+      "term": "calibrate",
+      "forms": [
+        "calibrate",
+        "calibrates",
+        "calibrated",
+        "calibrating"
+      ],
+      "partOfSpeech": "verb",
+      "definition": "To adjust a judgment or level of trust so that it better matches observed reality.",
+      "armenian": "ճշգրտել; համապատասխանեցնել իրական հնարավորություններին",
+      "example": "Reviewing several actual failures helped us calibrate our trust in the triage agent.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/calibrate"
+    },
+    {
+      "id": "vocab-comprehension",
+      "term": "comprehension",
+      "forms": [
+        "comprehension"
+      ],
+      "partOfSpeech": "noun",
+      "definition": "The ability to understand the meaning or operation of something.",
+      "armenian": "ըմբռնում; հասկանալու կարողություն",
+      "example": "Explaining the failure in my own words tested my comprehension of the incident.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/comprehension"
+    },
+    {
+      "id": "vocab-synthesize",
+      "term": "synthesize",
+      "forms": [
+        "synthesize",
+        "synthesizes",
+        "synthesized",
+        "synthesizing"
+      ],
+      "partOfSpeech": "verb",
+      "definition": "To combine information from several sources into a connected account.",
+      "armenian": "համադրել և ամբողջացնել",
+      "example": "The agent synthesized the interview notes into three recurring customer concerns.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/synthesize"
+    },
+    {
+      "id": "vocab-rationalize",
+      "term": "rationalize",
+      "forms": [
+        "rationalize",
+        "rationalizes",
+        "rationalized",
+        "rationalizing"
+      ],
+      "partOfSpeech": "verb",
+      "definition": "To invent a reasonable-sounding justification for an outcome or decision after the fact.",
+      "armenian": "հետին թվով արդարացնել՝ տրամաբանական թվացող պատճառաբանություն գտնելով",
+      "example": "Without a clear finish criterion, we might rationalize an incomplete result as good enough.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/rationalize"
+    },
+    {
+      "id": "vocab-pristine",
+      "term": "pristine",
+      "forms": [
+        "pristine"
+      ],
+      "partOfSpeech": "adjective",
+      "definition": "Looking perfectly clean, orderly, or undamaged.",
+      "armenian": "անթերի տեսք ունեցող; մաքուր ու անաղարտ",
+      "example": "The repository looked pristine, but the team could not explain its recovery behavior.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/pristine"
+    },
+    {
+      "id": "vocab-scope",
+      "term": "scope",
+      "forms": [
+        "scope",
+        "out-of-scope",
+        "out of scope"
+      ],
+      "partOfSpeech": "noun",
+      "definition": "The boundaries of what a task or project includes.",
+      "armenian": "ընդգրկում; աշխատանքի սահմաններ",
+      "example": "We agreed that redesigning the dashboard was outside the scope of this bug fix.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/scope"
+    },
+    {
+      "id": "vocab-stance",
+      "term": "stance",
+      "forms": [
+        "stance",
+        "stances"
+      ],
+      "partOfSpeech": "noun",
+      "definition": "A position or opinion about an issue.",
+      "armenian": "դիրքորոշում",
+      "example": "I changed my stance after the reviewer showed that our test missed a common failure mode.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/stance"
+    },
+    {
+      "id": "vocab-cede",
+      "term": "cede",
+      "forms": [
+        "cede",
+        "cedes",
+        "ceded",
+        "ceding"
+      ],
+      "partOfSpeech": "verb",
+      "definition": "To give up or transfer control, authority, or ownership.",
+      "armenian": "զիջել; փոխանցել վերահսկողությունը կամ իրավասությունը",
+      "example": "I can delegate the investigation without ceding the final release decision.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/cede"
+    },
+    {
+      "id": "vocab-recoverable",
+      "term": "recoverable",
+      "forms": [
+        "recoverable"
+      ],
+      "partOfSpeech": "adjective",
+      "definition": "Able to be regained, restored, or reconstructed.",
+      "armenian": "վերականգնելի",
+      "example": "Our understanding was recoverable because we still had the source code, design notes, and traces.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/recoverable"
+    },
+    {
+      "id": "vocab-amplification",
+      "term": "amplification",
+      "forms": [
+        "amplification"
+      ],
+      "partOfSpeech": "noun",
+      "definition": "An increase in the strength, reach, or effect of something.",
+      "armenian": "ուժեղացում; ազդեցության մեծացում",
+      "example": "The author presents better questions and better responses as a cycle of mutual amplification.",
+      "dictionaryUrl": "https://www.merriam-webster.com/dictionary/amplification"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "quiz-main-argument",
+      "question": "What is the author's main purpose in this article?",
+      "options": [
+        "To persuade engineers to stop using AI agents for important work.",
+        "To explain how people can preserve critical thinking while benefiting from agents.",
+        "To show that a well-written AI answer is usually safe to accept without review.",
+        "To argue that every line of a large codebase must be remembered."
+      ],
+      "correctIndex": 1,
+      "explanation": "The author explicitly supports agentic workflows and focuses on deliberate habits that preserve judgment, understanding, and responsibility."
+    },
+    {
+      "id": "quiz-offloading-ownership",
+      "question": "Which situation best illustrates cognitive offloading while maintaining ownership?",
+      "options": [
+        "Approving a report because its formatting looks professional.",
+        "Treating an agent's conclusion as an established fact before examining it.",
+        "Asking an agent to investigate a failure, then checking its evidence and explaining the conclusion yourself.",
+        "Accepting a recommendation even though neither you nor the agent can explain it."
+      ],
+      "correctIndex": 2,
+      "explanation": "In the author's distinction, offloading transfers work while the person retains ownership of the result. Checking evidence and being able to explain the conclusion demonstrate that ownership."
+    },
+    {
+      "id": "quiz-initial-hypothesis",
+      "question": "Why does the author recommend forming a hypothesis before reading an agent's answer?",
+      "options": [
+        "A persuasive response can make alternative explanations harder to imagine.",
+        "The first hypothesis must remain unchanged throughout the task.",
+        "A hypothesis removes the need for evidence.",
+        "The agent must be prevented from suggesting a different conclusion."
+      ],
+      "correctIndex": 0,
+      "explanation": "An initial hypothesis gives you a position to examine before fluent output shapes your thinking. The author says a bad guess is acceptable and can change when new information appears."
+    },
+    {
+      "id": "quiz-green-check",
+      "question": "An agent changes a feature and writes a passing test that repeats the same mistaken assumption. What would the author ask you to examine?",
+      "options": [
+        "Whether the test output contains enough green symbols.",
+        "Whether the agent used confident language in its summary.",
+        "Whether the test file is shorter than the implementation.",
+        "What behavior the test actually established and what failure it could still miss."
+      ],
+      "correctIndex": 3,
+      "explanation": "The article warns that a feature and its test can share a mistake. A passing result must be interpreted according to the specific behavior checked and the limits of that check."
+    },
+    {
+      "id": "quiz-definition-of-done",
+      "question": "According to the article, when should you define what counts as verified?",
+      "options": [
+        "After reading the agent's final summary, so the definition matches the result.",
+        "Before the work is completed, using concrete evidence or observable criteria.",
+        "Only after a customer reports a problem.",
+        "Never; the agent should decide whether its own work is sufficient."
+      ],
+      "correctIndex": 1,
+      "explanation": "The author recommends setting the finish criteria in advance because people can otherwise rationalize whatever outcome they receive."
+    },
+    {
+      "id": "quiz-local-understanding",
+      "question": "What does the author say about understanding a large codebase?",
+      "options": [
+        "You must memorize the entire system before delegating any task.",
+        "Passing tests make understanding any part of the system unnecessary.",
+        "You can rebuild understanding of the relevant part when needed, while recognizing what you do not currently understand.",
+        "Asking an agent to explain code always counts as cognitive surrender."
+      ],
+      "correctIndex": 2,
+      "explanation": "The article accepts that a complete mental model may be impractical. It emphasizes awareness of knowledge gaps and the ability to reconstruct local understanding when the work requires it."
+    },
+    {
+      "id": "quiz-hidden-decisions",
+      "question": "Why does the author recommend asking an agent to list its decisions and assumptions?",
+      "options": [
+        "A successful-looking summary may hide choices about defaults, scope, or conflicting requirements.",
+        "The list guarantees that every decision was correct.",
+        "The list makes it unnecessary to examine any evidence.",
+        "Agents are unable to make small implementation decisions."
+      ],
+      "correctIndex": 0,
+      "explanation": "The article argues that reviewing only the visible output can miss the choices made during the work. Listing those choices helps the reviewer assess whether they match the intended result."
+    },
+    {
+      "id": "quiz-attention-volume",
+      "question": "What response does the author suggest when completed agent work accumulates faster than you can responsibly review it?",
+      "options": [
+        "Start more sessions so that the existing review backlog becomes less noticeable.",
+        "Approve all work whose variable names look reasonable.",
+        "Remove the finish criteria to make reviews faster.",
+        "Improve the checks so less work needs your attention, or reduce the pace of production."
+      ],
+      "correctIndex": 3,
+      "explanation": "The author treats attention as a limited resource. More generated output does not resolve a review bottleneck; better verification or a slower pace can."
+    },
+    {
+      "id": "quiz-non-code-verification",
+      "question": "An agent summarizes fifty customer calls. Which action best follows the article's advice?",
+      "options": [
+        "Accept the summary because fifty calls are too many for any checking.",
+        "Compare selected original records with the summary and verify a number that the recommendation depends on.",
+        "Ask whether the model feels confident and treat a positive answer as sufficient evidence.",
+        "Review only the report's table of contents."
+      ],
+      "correctIndex": 1,
+      "explanation": "The article extends verification beyond code: inspect some source documents and check calculations that materially support a recommendation. Sampling does not prove every detail, but it can test important claims."
+    },
+    {
+      "id": "quiz-accountability",
+      "question": "In the author's view, what remains the human's responsibility even if future models perform much more of the work and auditing?",
+      "options": [
+        "Manually performing every routine debugging step.",
+        "Remembering every generated sentence word for word.",
+        "Deciding what is worth building and remaining accountable for the outcome.",
+        "Agreeing with the model whenever it appears more capable."
+      ],
+      "correctIndex": 2,
+      "explanation": "The author's central position is that people can delegate work and much of its checking, while still owning consequential choices and responsibility for what ships."
+    }
+  ],
+  "cloze": [
+    {
+      "id": "cloze-hypothesis",
+      "sentence": "Before reading the agent's answer, I wrote down a testable ____ about the cause of the failure.",
+      "answer": "hypothesis",
+      "hint": "A noun beginning with h: a proposed explanation that evidence can support or challenge."
+    },
+    {
+      "id": "cloze-evidence",
+      "sentence": "A confident summary is less useful than concrete ____ from the original logs.",
+      "answer": "evidence",
+      "hint": "An uncountable noun beginning with e: facts or records that help establish whether a claim is true."
+    },
+    {
+      "id": "cloze-assumptions",
+      "sentence": "We asked the agent to list its untested ____ so that we could check them one by one.",
+      "answer": "assumptions",
+      "hint": "A plural noun beginning with a: things treated as true before they are established."
+    },
+    {
+      "id": "cloze-accountability",
+      "sentence": "Delegating the analysis does not remove my ____ for the final decision.",
+      "answer": "accountability",
+      "hint": "A noun beginning with a: the duty to explain decisions and accept responsibility for their consequences."
+    },
+    {
+      "id": "cloze-rationale",
+      "sentence": "Before approving the new default, I asked the engineer to explain the ____ behind it.",
+      "answer": "rationale",
+      "hint": "A noun beginning with r: the reasons supporting a particular choice."
+    },
+    {
+      "id": "cloze-counterargument",
+      "sentence": "The reviewer offered a strong ____ that challenged our preferred solution.",
+      "answer": "counterargument",
+      "hint": "A single-word noun beginning with c: a reason that opposes another argument."
+    },
+    {
+      "id": "cloze-implicit",
+      "sentence": "The requirement was ____: everyone assumed it, but nobody had written it down.",
+      "answer": "implicit",
+      "hint": "An adjective beginning with i: understood without being directly stated."
+    },
+    {
+      "id": "cloze-rationalize",
+      "sentence": "If we define success only after seeing the result, we may ____ an incomplete outcome as acceptable.",
+      "answer": "rationalize",
+      "hint": "A verb beginning with r: invent a reasonable-sounding justification after the fact."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "speaking-core-argument",
+      "prompt": "Speak for 90 seconds without looking at the article. Explain its main argument to a colleague who uses agents every day. Distinguish useful delegation from losing ownership, and give one concrete example of each.",
+      "tip": "Start with: 'The author supports using agents, but argues that…' Use offload, evidence, and accountability. End by saying which claim you agree or disagree with and why."
+    },
+    {
+      "id": "speaking-ci-triage",
+      "prompt": "Role-play a two-minute CI incident review. An agent attributes a failed build to a network timeout. State your initial hypothesis, ask for two specific pieces of evidence, propose one alternative explanation, and describe a check that could distinguish the explanations.",
+      "tip": "Useful phrases: 'My initial hypothesis is…', 'What evidence supports that?', 'An alternative explanation could be…', and 'If that were true, we would expect…'. Treat the scenario as hypothetical; do not invent actual incident results."
+    },
+    {
+      "id": "speaking-review-green-check",
+      "prompt": "Role-play a reviewer and a developer for three minutes. A pull request passes all its existing tests, but it changes retry behavior. The reviewer asks what the checks establish and what they may miss. The developer explains one limitation and proposes one additional check with a clear expected result.",
+      "tip": "Use: 'This test establishes that…', 'It does not cover…', and 'Before approving this change, I would like to see…'. Switch roles halfway through. Avoid claiming that any single passing test proves the whole feature correct."
+    },
+    {
+      "id": "speaking-delegation-decision",
+      "prompt": "Compare two tasks: selecting a venue for an informal team lunch and deciding whether to ship a change that affects customer data. For each, explain what you would delegate, what you would check yourself, and who would face the consequences of a mistake.",
+      "tip": "Organize your answer around stakes, reversibility, and ownership. Use: 'I am comfortable delegating… because…' and 'I would retain responsibility for…'. You may disagree with the author's examples if you explain your reasoning."
+    },
+    {
+      "id": "speaking-counterargument-debate",
+      "prompt": "Give a one-minute argument for this claim: 'As agents improve, humans will need to review less.' Then spend one minute presenting the strongest counterargument. Finish with a 30-second position that identifies what evidence could make you change your mind.",
+      "tip": "Separate capability from accountability. Use: 'One argument in favor is…', 'However, that assumes…', and 'I would revise my position if…'. Your goal is a reasoned position, not automatic agreement with either side."
+    },
+    {
+      "id": "speaking-request-brief",
+      "prompt": "Dictate a two-minute brief for an agent investigating a slow deployment pipeline. Specify the audience, the problem, the available evidence, the scope, one constraint, and the definition of done. Then name one decision you want the agent to bring back to you before proceeding.",
+      "tip": "Use this sequence: 'The goal is… The audience is… You can use… Stay within… Do not assume… We will consider this finished when…'. Include an observable result, such as a reproducible timing comparison or a trace that supports the identified bottleneck."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "grammar-conditionals",
+      "title": "Conditionals for testing an explanation",
+      "explanation": "Use conditionals to connect an assumption with an expected result. For an open, realistic possibility, use if + present simple, followed by will, can, or an imperative: 'If the logs confirm the timeout, we will investigate the connection.' For a hypothetical situation, use if + past simple, followed by would or could + base verb: 'If the timeout were the only cause, a longer limit would solve the problem.' The past form in this second pattern creates distance from reality; it does not necessarily refer to past time. In formal hypothetical statements, were works with every subject. For an unreal past condition, use if + past perfect and would/could/might have + past participle: 'If we had checked the original trace, we might have noticed the missing request.' Could or might expresses possibility; would presents the consequence more firmly. These structures make reasoning explicit, but the conditional itself does not establish that its assumption is true.",
+      "examples": [
+        "Open possibility: If the next run fails in the same way, we will compare its trace with the successful run.",
+        "Hypothetical reasoning: If this assumption were wrong, the recommendation would need to change.",
+        "A question for testing a claim: What would we expect to observe if the agent's explanation were correct?",
+        "An unreal past possibility: If we had tested the default setting, we might have discovered the problem before release."
+      ],
+      "exercise": "Complete the sentences using the requested form. 1. Open possibility: If the trace ____ (confirm) the timeout, we ____ (will / investigate) the connection. 2. Hypothetical situation: If this assumption ____ (be) wrong, the conclusion ____ (would / change). 3. Unreal past possibility: If we ____ (check) the original log, we ____ (might / notice) the missing request.",
+      "answer": "1. confirms; will investigate. 2. were; would change. 3. had checked; might have noticed. Sentence 3 expresses a possible missed opportunity; it does not claim that checking would certainly have revealed the issue."
+    },
+    {
+      "id": "grammar-modal-perfect",
+      "title": "Modal perfect forms: uncertainty, inference, and missed checks",
+      "explanation": "Use a modal verb + have + past participle to discuss a past event from a present viewpoint. May have, might have, and could have can express a possible explanation: 'The agent might have assumed that retries were safe.' Must have expresses a strong inference based on evidence, not direct observation: 'The check must have run against another revision; the recorded commit does not match.' Cannot have or can't have expresses a strong conclusion that something was impossible: 'The test can't have exercised the default value; its execution trace shows that it always supplied an explicit value.' Should have usually expresses a past expectation, recommendation, or criticism: 'We should have stated the acceptance criteria earlier.' Context matters: could have can also describe an opportunity that was not taken, and should have can describe something expected to be complete. Choose a form that matches both your intended meaning and the strength of your evidence. A confident modal verb is not a substitute for checking the claim.",
+      "examples": [
+        "Possible explanation: The agent might have copied an assumption from the earlier summary.",
+        "Strong inference: The report must have used an older dataset; its source date is a month earlier than ours.",
+        "Strong negative inference: The screenshot can't have come from the new build; it shows a button that the new build removed.",
+        "Missed recommendation: We should have asked what the passing test did not cover.",
+        "Unused opportunity: We could have compared the source documents, but we chose to review only the summary."
+      ],
+      "exercise": "Choose the modal perfect form that matches the stated meaning. 1. A possible but unconfirmed explanation: 'The agent ____ the constraint.' Choose might have overlooked / must have overlooked. 2. A missed recommendation: 'We ____ the definition of done before starting.' Choose might have written / should have written. 3. A strong inference from a mismatched recorded commit: 'The check ____ against another revision.' Choose must have run / should have run. Explain why none of these forms replaces evidence.",
+      "answer": "1. might have overlooked: the explanation remains uncertain. 2. should have written: the speaker recommends an action that was not taken at the right time. 3. must have run: the speaker draws a strong inference from the recorded mismatch. Modal forms communicate how we interpret a situation; the underlying facts still need to support that interpretation."
+    }
+  ],
+  "sources": [
+    {
+      "id": "osmani-original",
+      "title": "Addy Osmani — Critical thinking when agents do the work (original X post; the reading text was supplied by the user)",
+      "url": "https://x.com/addyosmani/status/2117512471930167377"
+    },
+    {
+      "id": "osmani-readable-copy",
+      "title": "Readable reproduction of Addy Osmani’s article, with the linked words missing from the pasted copy (Thread Navigator)",
+      "url": "https://threadnavigator.com/thread/2117512471930167377/"
+    },
+    {
+      "id": "anthropic-supervision",
+      "title": "Anthropic — How AI is transforming work at Anthropic (primary research and its limitations)",
+      "url": "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic"
+    },
+    {
+      "id": "wharton-cognitive-surrender",
+      "title": "Knowledge at Wharton — How AI Is Reshaping Human Intuition and Reasoning, with Gideon Nave and Steven Shaw (optional listening and transcript)",
+      "url": "https://knowledge.wharton.upenn.edu/podcast/ripple-effect/how-ai-is-reshaping-human-intuition-and-reasoning-gideon-nave-and-steven-shaw/"
+    }
+  ],
+  "media": [
+    {
+      "id": "ct-human-judgment-cover",
+      "url": "/media/ct-human-judgment-cover.png",
+      "alt": "An illustrated person examines a translucent work panel through a magnifying glass, with an open notebook and three symbolic AI-agent cards nearby.",
+      "caption": "A pause for human judgment. Original AI-generated editorial illustration created for this lesson; it was not part of the supplied article.",
+      "credit": "Created with OpenAI image generation for Story Atlas",
+      "license": "Original AI-generated illustration created for this lesson",
+      "sourceUrl": "https://story-atlas-gk.onrender.com/media/ct-human-judgment-cover.png",
+      "changes": "Original generated PNG; no source photograph or existing article illustration used.",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "ct-delegation-spectrum",
+      "url": "/media/ct-delegation-spectrum.svg",
+      "alt": "Three vertically stacked cards compare cognitive offloading, deferral and cognitive surrender, showing a possible loss of ownership as an agent’s output becomes accepted without examination.",
+      "caption": "Delegation and ownership: a conceptual teaching aid based on the article. The downward arrows show a possible drift, not an inevitable sequence or a measured scientific scale. Open the credit link to view the full-size diagram.",
+      "credit": "Original educational diagram for Story Atlas",
+      "license": "Original educational artwork created for this lesson",
+      "changes": "Original self-contained SVG created for this lesson; no source image copied.",
+      "width": 1000,
+      "height": 1300,
+      "sourceUrl": "https://story-atlas-gk.onrender.com/media/ct-delegation-spectrum.svg"
+    },
+    {
+      "id": "ct-verification-loop",
+      "url": "/media/ct-verification-loop.svg",
+      "alt": "A verification loop runs from task framing through agent work and evidence collection to human judgment, with a return path for revision and an exit to shipping with responsibility.",
+      "caption": "An evidence loop for agent work. Define success upfront, inspect what the checks established and what they could miss, then revise or make an accountable decision. This schematic does not imply that passing tests guarantees correctness. Open the credit link to view the full-size diagram.",
+      "credit": "Original educational diagram for Story Atlas",
+      "license": "Original educational artwork created for this lesson",
+      "changes": "Original self-contained SVG created for this lesson; no source image copied.",
+      "width": 1000,
+      "height": 1300,
+      "sourceUrl": "https://story-atlas-gk.onrender.com/media/ct-verification-loop.svg"
+    },
+    {
+      "id": "ct-critical-thinking-map",
+      "url": "/media/ct-critical-thinking-map.svg",
+      "alt": "A concept map places human judgment in the centre, connected to framing the task before work, protecting attention during work, questioning evidence after work, and keeping ownership throughout.",
+      "caption": "A concept map of the article’s central responsibilities. It is an original learning aid, not a geographic map or a reproduction of an illustration from the source article. Open the credit link to view the full-size diagram.",
+      "credit": "Original educational diagram for Story Atlas",
+      "license": "Original educational artwork created for this lesson",
+      "changes": "Original self-contained SVG created for this lesson; no source image copied.",
+      "width": 1000,
+      "height": 1300,
+      "sourceUrl": "https://story-atlas-gk.onrender.com/media/ct-critical-thinking-map.svg"
+    }
+  ]
+}

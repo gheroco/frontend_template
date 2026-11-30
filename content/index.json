@@ -611,6 +611,78 @@
       "createdAt": "2026-11-28T10:22:56Z",
       "vocabularyCount": 40,
       "questionCount": 10
+    },
+    {
+      "slug": "critical-thinking-when-agents-do-the-work",
+      "title": "Critical thinking when agents do the work",
+      "subtitle": "An essay by Addy Osmani on judgment, verification, and accountability. Reading note: the complete supplied copy is preserved, including gaps where linked words were missing. The illustrations and practice activities were added for this lesson.",
+      "description": "Read the complete supplied essay about staying intellectually involved while AI agents do the work. Explore delegation, evidence, assumptions, prompt quality, and accountability, with original visual guides, Armenian vocabulary, grammar, and professional speaking practice. The pasted copy contains missing linked words; those gaps are preserved and the source links are provided.",
+      "category": "Technology & critical thinking",
+      "level": "B2–C1",
+      "language": "en",
+      "estimatedMinutes": 20,
+      "tags": [
+        "AI agents",
+        "Critical thinking",
+        "Professional English",
+        "Software engineering",
+        "Verification",
+        "Accountability",
+        "Decision-making"
+      ],
+      "media": [
+        {
+          "id": "ct-human-judgment-cover",
+          "url": "/media/ct-human-judgment-cover.png",
+          "alt": "An illustrated person examines a translucent work panel through a magnifying glass, with an open notebook and three symbolic AI-agent cards nearby.",
+          "caption": "A pause for human judgment. Original AI-generated editorial illustration created for this lesson; it was not part of the supplied article.",
+          "credit": "Created with OpenAI image generation for Story Atlas",
+          "license": "Original AI-generated illustration created for this lesson",
+          "sourceUrl": "https://story-atlas-gk.onrender.com/media/ct-human-judgment-cover.png",
+          "changes": "Original generated PNG; no source photograph or existing article illustration used.",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "id": "ct-delegation-spectrum",
+          "url": "/media/ct-delegation-spectrum.svg",
+          "alt": "Three vertically stacked cards compare cognitive offloading, deferral and cognitive surrender, showing a possible loss of ownership as an agent’s output becomes accepted without examination.",
+          "caption": "Delegation and ownership: a conceptual teaching aid based on the article. The downward arrows show a possible drift, not an inevitable sequence or a measured scientific scale. Open the credit link to view the full-size diagram.",
+          "credit": "Original educational diagram for Story Atlas",
+          "license": "Original educational artwork created for this lesson",
+          "changes": "Original self-contained SVG created for this lesson; no source image copied.",
+          "width": 1000,
+          "height": 1300,
+          "sourceUrl": "https://story-atlas-gk.onrender.com/media/ct-delegation-spectrum.svg"
+        },
+        {
+          "id": "ct-verification-loop",
+          "url": "/media/ct-verification-loop.svg",
+          "alt": "A verification loop runs from task framing through agent work and evidence collection to human judgment, with a return path for revision and an exit to shipping with responsibility.",
+          "caption": "An evidence loop for agent work. Define success upfront, inspect what the checks established and what they could miss, then revise or make an accountable decision. This schematic does not imply that passing tests guarantees correctness. Open the credit link to view the full-size diagram.",
+          "credit": "Original educational diagram for Story Atlas",
+          "license": "Original educational artwork created for this lesson",
+          "changes": "Original self-contained SVG created for this lesson; no source image copied.",
+          "width": 1000,
+          "height": 1300,
+          "sourceUrl": "https://story-atlas-gk.onrender.com/media/ct-verification-loop.svg"
+        },
+        {
+          "id": "ct-critical-thinking-map",
+          "url": "/media/ct-critical-thinking-map.svg",
+          "alt": "A concept map places human judgment in the centre, connected to framing the task before work, protecting attention during work, questioning evidence after work, and keeping ownership throughout.",
+          "caption": "A concept map of the article’s central responsibilities. It is an original learning aid, not a geographic map or a reproduction of an illustration from the source article. Open the credit link to view the full-size diagram.",
+          "credit": "Original educational diagram for Story Atlas",
+          "license": "Original educational artwork created for this lesson",
+          "changes": "Original self-contained SVG created for this lesson; no source image copied.",
+          "width": 1000,
+          "height": 1300,
+          "sourceUrl": "https://story-atlas-gk.onrender.com/media/ct-critical-thinking-map.svg"
+        }
+      ],
+      "createdAt": "2026-11-30T14:53:54.785Z",
+      "vocabularyCount": 30,
+      "questionCount": 10
     }
   ]
 }
